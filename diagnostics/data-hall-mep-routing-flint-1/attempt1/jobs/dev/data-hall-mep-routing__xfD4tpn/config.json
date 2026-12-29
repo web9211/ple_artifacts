@@ -1,0 +1,35 @@
+{
+    "task": {
+        "path": "/home/kartiksingh912235/ple-stage1-runs/data-hall-mep-routing-flint-1/tasks/data-hall-mep-routing"
+    },
+    "trial_name": "data-hall-mep-routing__xfD4tpn",
+    "trials_dir": "/home/kartiksingh912235/ple-stage1-runs/data-hall-mep-routing-flint-1/attempt1/jobs/dev",
+    "agent": {
+        "import_path": "kit.harbor_agent:ServeAgent",
+        "model_name": "openai-compatible/z-ai/glm-5.3:free",
+        "kwargs": {
+            "harness": "ple-engineering-harness",
+            "image": "plebench-serve:371cb1d87a9af23f",
+            "serve": "node /opt/harness/src/serve.mjs",
+            "allow": [
+                "openrouter.ai:443",
+                "api.groq.com:443"
+            ],
+            "exceptions": [],
+            "run": "aab038fe4e10",
+            "deliverables": {
+                "data-hall-mep-routing": [
+                    "/app/files/dc_model__hall_seed000_d000__mep_routing/output/solution.py"
+                ]
+            },
+            "env_file": "/home/kartiksingh912235/.cache/plebench/.kit/private_env/23472-1e598e44d141/serve.env"
+        }
+    },
+    "environment": {
+        "import_path": "kit.harbor_docker:KitDockerEnvironment",
+        "extra_docker_compose": [
+            "/home/kartiksingh912235/ple-stage1-runs/data-hall-mep-routing-flint-1/attempt1/task-limits.yaml"
+        ]
+    },
+    "job_id": "9f0c244b-620a-457d-b569-87e3c0f585a7"
+}

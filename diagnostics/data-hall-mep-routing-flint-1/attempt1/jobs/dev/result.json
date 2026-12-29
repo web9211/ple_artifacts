@@ -1,0 +1,39 @@
+{
+    "id": "9f0c244b-620a-457d-b569-87e3c0f585a7",
+    "started_at": "2026-12-29T10:57:28.469218",
+    "updated_at": "2026-12-29T11:33:55.946302",
+    "finished_at": "2026-12-29T11:33:55.946302",
+    "n_total_trials": 1,
+    "stats": {
+        "n_completed_trials": 1,
+        "n_errored_trials": 0,
+        "n_running_trials": 0,
+        "n_pending_trials": 0,
+        "n_cancelled_trials": 0,
+        "n_retries": 0,
+        "evals": {
+            "plebench-serve__z-ai/glm-5.3:free__adhoc": {
+                "n_trials": 1,
+                "n_errors": 0,
+                "metrics": [
+                    {
+                        "mean": 0.0
+                    }
+                ],
+                "pass_at_k": {},
+                "reward_stats": {
+                    "reward": {
+                        "0.0": [
+                            "data-hall-mep-routing__xfD4tpn"
+                        ]
+                    }
+                },
+                "exception_stats": {}
+            }
+        },
+        "n_input_tokens": 524119,
+        "n_cache_tokens": 482944,
+        "n_output_tokens": 27309,
+        "cost_usd": null
+    }
+}

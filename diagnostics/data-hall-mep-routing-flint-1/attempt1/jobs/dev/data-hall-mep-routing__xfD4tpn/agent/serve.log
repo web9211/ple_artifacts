@@ -1,0 +1,64 @@
+(node:1) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+{"ts":"2026-12-29T10:57:37.056Z","level":"info","message":"PLE WebSocket server listening","port":8765,"provider_chain":["openrouter","groq"],"official_mode":false}
+{"ts":"2026-12-29T10:57:39.701Z","level":"info","message":"In-memory workspace baseline created","file_count":8}
+{"ts":"2026-12-29T10:57:41.661Z","level":"info","message":"Workspace discovery completed","file_count":8,"parsed_count":7,"discovery_bytes_read":1405113,"skipped_by_file_limit":0,"skipped_by_byte_limit":0,"skipped_by_file_size":0,"revision_candidates":0,"parse_warnings":0}
+{"ts":"2026-12-29T10:57:50.671Z","level":"info","message":"Task plan processed","approved":0,"rejected":3}
+{"ts":"2026-12-29T10:58:32.310Z","level":"info","message":"Task plan processed","approved":1,"rejected":2}
+{"ts":"2026-12-29T10:59:19.979Z","level":"info","message":"Task plan processed","approved":0,"rejected":1}
+{"ts":"2026-12-29T10:59:29.590Z","level":"info","message":"Task plan processed","approved":0,"rejected":1}
+{"ts":"2026-12-29T11:00:02.975Z","level":"info","message":"Task plan processed","approved":2,"rejected":1}
+{"ts":"2026-12-29T11:00:20.503Z","level":"info","message":"Task plan processed","approved":2,"rejected":1}
+{"ts":"2026-12-29T11:00:24.055Z","level":"warn","message":"Agent tool call failed","tool":"exec","error_type":"Error"}
+{"ts":"2026-12-29T11:00:28.350Z","level":"warn","message":"Agent tool call failed","tool":"exec","error_type":"Error"}
+{"ts":"2026-12-29T11:00:31.679Z","level":"warn","message":"Agent tool call failed","tool":"exec","error_type":"Error"}
+{"ts":"2026-12-29T11:00:35.124Z","level":"warn","message":"Agent tool call failed","tool":"exec","error_type":"Error"}
+{"ts":"2026-12-29T11:01:24.072Z","level":"warn","message":"Agent tool call failed","tool":"exec","error_type":"Error"}
+{"ts":"2026-12-29T11:01:28.629Z","level":"warn","message":"Agent tool call failed","tool":"exec","error_type":"Error"}
+{"ts":"2026-12-29T11:02:00.325Z","level":"warn","message":"Agent tool call failed","tool":"exec","error_type":"Error"}
+{"ts":"2026-12-29T11:02:20.167Z","level":"info","message":"Task plan processed","approved":3,"rejected":0}
+{"ts":"2026-12-29T11:02:31.038Z","level":"warn","message":"Agent tool call failed","tool":"exec","error_type":"Error"}
+{"ts":"2026-12-29T11:02:36.459Z","level":"warn","message":"Agent tool call failed","tool":"exec","error_type":"Error"}
+{"ts":"2026-12-29T11:02:55.466Z","level":"warn","message":"Agent tool call failed","tool":"exec","error_type":"Error"}
+{"ts":"2026-12-29T11:03:01.922Z","level":"warn","message":"Agent tool call failed","tool":"exec","error_type":"Error"}
+{"ts":"2026-12-29T11:03:10.676Z","level":"warn","message":"Agent tool call failed","tool":"exec","error_type":"Error"}
+{"ts":"2026-12-29T11:03:16.334Z","level":"warn","message":"Agent tool call failed","tool":"exec","error_type":"Error"}
+{"ts":"2026-12-29T11:03:33.296Z","level":"warn","message":"Agent tool call failed","tool":"exec","error_type":"Error"}
+{"ts":"2026-12-29T11:03:37.795Z","level":"warn","message":"Agent tool call failed","tool":"exec","error_type":"Error"}
+{"ts":"2026-12-29T11:03:49.390Z","level":"warn","message":"Agent tool call failed","tool":"exec","error_type":"Error"}
+{"ts":"2026-12-29T11:04:18.402Z","level":"warn","message":"Agent tool call failed","tool":"exec","error_type":"Error"}
+{"ts":"2026-12-29T11:04:40.596Z","level":"warn","message":"Agent tool call failed","tool":"exec","error_type":"Error"}
+{"ts":"2026-12-29T11:18:43.799Z","level":"warn","message":"Retrying transient model failure; partial output discarded","provider":"openrouter","attempt":1,"wait_ms":5000,"error_type":"Error","error_message":"Model stream ended because the output token limit was reached; partial output was discarded"}
+{"ts":"2026-12-29T11:18:56.110Z","level":"warn","message":"Agent tool call failed","tool":"read_file","error_type":"Error"}
+{"ts":"2026-12-29T11:19:18.865Z","level":"info","message":"Task plan processed","approved":0,"rejected":7}
+{"ts":"2026-12-29T11:19:39.367Z","level":"warn","message":"Agent tool call failed","tool":"exec","error_type":"Error"}
+{"ts":"2026-12-29T11:19:48.670Z","level":"warn","message":"Agent tool call failed","tool":"exec","error_type":"Error"}
+{"ts":"2026-12-29T11:20:26.876Z","level":"warn","message":"Agent tool call failed","tool":"write_file","error_type":"Error"}
+{"ts":"2026-12-29T11:20:45.216Z","level":"info","message":"Task plan processed","approved":3,"rejected":0}
+{"ts":"2026-12-29T11:20:48.628Z","level":"warn","message":"Agent tool call failed","tool":"exec","error_type":"Error"}
+{"ts":"2026-12-29T11:20:50.758Z","level":"warn","message":"File parser failed; file remains available to the agent through task tools","extension":".ifc","error_type":"TypeError"}
+{"ts":"2026-12-29T11:20:59.749Z","level":"warn","message":"Agent tool call failed","tool":"exec","error_type":"Error"}
+{"ts":"2026-12-29T11:21:07.229Z","level":"warn","message":"Agent tool call failed","tool":"read_file","error_type":"Error"}
+{"ts":"2026-12-29T11:21:28.295Z","level":"warn","message":"Agent tool call failed","tool":"write_file","error_type":"Error"}
+{"ts":"2026-12-29T11:21:35.560Z","level":"warn","message":"Agent tool call failed","tool":"write_file","error_type":"Error"}
+{"ts":"2026-12-29T11:21:35.872Z","level":"warn","message":"File parser failed; file remains available to the agent through task tools","extension":".ifc","error_type":"TypeError"}
+{"ts":"2026-12-29T11:21:57.957Z","level":"info","message":"Task plan processed","approved":0,"rejected":7}
+{"ts":"2026-12-29T11:22:42.786Z","level":"info","message":"Task plan processed","approved":3,"rejected":7}
+{"ts":"2026-12-29T11:22:46.911Z","level":"warn","message":"Agent tool call failed","tool":"write_file","error_type":"Error"}
+{"ts":"2026-12-29T11:23:03.504Z","level":"warn","message":"File parser failed; file remains available to the agent through task tools","extension":".ifc","error_type":"TypeError"}
+{"ts":"2026-12-29T11:23:04.081Z","level":"warn","message":"File parser failed; file remains available to the agent through task tools","extension":".ifc","error_type":"TypeError"}
+{"ts":"2026-12-29T11:23:32.752Z","level":"info","message":"Task plan processed","approved":3,"rejected":7}
+{"ts":"2026-12-29T11:23:37.381Z","level":"warn","message":"Agent tool call failed","tool":"exec","error_type":"Error"}
+{"ts":"2026-12-29T11:23:49.597Z","level":"warn","message":"Agent tool call failed","tool":"exec","error_type":"Error"}
+{"ts":"2026-12-29T11:24:22.660Z","level":"info","message":"Task plan processed","approved":0,"rejected":7}
+{"ts":"2026-12-29T11:24:23.017Z","level":"warn","message":"File parser failed; file remains available to the agent through task tools","extension":".ifc","error_type":"TypeError"}
+{"ts":"2026-12-29T11:31:31.185Z","level":"warn","message":"Agent tool call failed","tool":"write_file","error_type":"Error"}
+{"ts":"2026-12-29T11:32:26.897Z","level":"warn","message":"Agent tool call failed","tool":"write_file","error_type":"Error"}
+{"ts":"2026-12-29T11:32:27.177Z","level":"warn","message":"File parser failed; file remains available to the agent through task tools","extension":".ifc","error_type":"TypeError"}
+{"ts":"2026-12-29T11:32:27.791Z","level":"warn","message":"Retrying transient model failure; partial output discarded","provider":"openrouter","attempt":1,"wait_ms":5000,"error_type":"Error","error_message":"Provider openrouter returned HTTP 429: {\"error\":{\"message\":\"Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: [URL] for the daily reset (see X-RateLimit-Reset), or purchase credits to raise your free-model daily limit.\",\"provider_name\":null}},\"user_id\":\"user_3NvGpxKMOTVxam5npdhvESBQ03I\"}","http_status":429}
+{"ts":"2026-12-29T11:32:32.837Z","level":"warn","message":"Retrying transient model failure; partial output discarded","provider":"openrouter","attempt":2,"wait_ms":15000,"error_type":"Error","error_message":"Provider openrouter returned HTTP 429: {\"error\":{\"message\":\"Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: [URL] for the daily reset (see X-RateLimit-Reset), or purchase credits to raise your free-model daily limit.\",\"provider_name\":null}},\"user_id\":\"user_3NvGpxKMOTVxam5npdhvESBQ03I\"}","http_status":429}
+{"ts":"2026-12-29T11:32:47.944Z","level":"warn","message":"Retrying transient model failure; partial output discarded","provider":"openrouter","attempt":3,"wait_ms":30000,"error_type":"Error","error_message":"Provider openrouter returned HTTP 429: {\"error\":{\"message\":\"Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: [URL] for the daily reset (see X-RateLimit-Reset), or purchase credits to raise your free-model daily limit.\",\"provider_name\":null}},\"user_id\":\"user_3NvGpxKMOTVxam5npdhvESBQ03I\"}","http_status":429}
+{"ts":"2026-12-29T11:33:18.025Z","level":"warn","message":"Model provider exhausted; trying configured fallback","provider":"openrouter","next_provider":"groq","cycle":1}
+{"ts":"2026-12-29T11:33:20.845Z","level":"warn","message":"File parser failed; file remains available to the agent through task tools","extension":".ifc","error_type":"TypeError"}
+{"ts":"2026-12-29T11:33:21.684Z","level":"warn","message":"File parser failed; file remains available to the agent through task tools","extension":".ifc","error_type":"TypeError"}
+{"ts":"2026-12-29T11:33:22.224Z","level":"info","message":"Five-pass exit gate completed","verified":false,"hard_clear":false,"review_status":"FAIL","issue_count":2}

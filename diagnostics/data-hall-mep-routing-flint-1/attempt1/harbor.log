@@ -1,0 +1,26 @@
+  1/1 Mean: 0.000 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 0:36:27 0:00:00
+adhoc • plebench-serve • z-ai/glm-5.3:free
+┏━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━┓
+┃ Trials ┃ Exceptions ┃  Mean ┃
+┡━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━━┩
+│      1 │          0 │ 0.000 │
+└────────┴────────────┴───────┘
+
+┏━━━━━━━━┳━━━━━━━┓
+┃ Reward ┃ Count ┃
+┡━━━━━━━━╇━━━━━━━┩
+│ 0.0    │     1 │
+└────────┴───────┘
+
+Job Info
+Total runtime: 36m 27s
+Results written to 
+/home/kartiksingh912235/ple-stage1-runs/data-hall-mep-routing-flint-1/a
+ttempt1/jobs/dev/result.json
+Inspect results by running `harbor view 
+/home/kartiksingh912235/ple-stage1-runs/data-hall-mep-routing-flint-1/a
+ttempt1/jobs`
+Share results by running `harbor upload 
+/home/kartiksingh912235/ple-stage1-runs/data-hall-mep-routing-flint-1/a
+ttempt1/jobs/dev`
+
