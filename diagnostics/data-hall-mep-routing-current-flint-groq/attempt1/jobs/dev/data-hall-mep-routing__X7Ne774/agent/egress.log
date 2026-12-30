@@ -1,0 +1,87 @@
+{"t": 1798624292.786, "kind": "start", "allow": ["api.groq.com:443", "openrouter.ai:443"], "exceptions": [], "forward": "serve:8765"}
+{"t": 1798624302.113, "kind": "allowed", "method": "CONNECT", "host": "api.groq.com", "port": 443, "address": "172.64.149.20", "reason": "declared", "sni": "api.groq.com"}
+{"t": 1798624307.465, "kind": "allowed", "method": "CONNECT", "host": "openrouter.ai", "port": 443, "address": "104.18.2.115", "reason": "declared", "sni": "openrouter.ai"}
+{"t": 1798624311.464, "kind": "closed", "host": "api.groq.com", "port": 443, "bytes_up": 1513512, "bytes_down": 10158}
+{"t": 1798624316.752, "kind": "closed", "host": "openrouter.ai", "port": 443, "bytes_up": 23070, "bytes_down": 41149}
+{"t": 1798624317.686, "kind": "allowed", "method": "CONNECT", "host": "openrouter.ai", "port": 443, "address": "104.18.3.115", "reason": "declared", "sni": "openrouter.ai"}
+{"t": 1798624374.627, "kind": "closed", "host": "openrouter.ai", "port": 443, "bytes_up": 25275, "bytes_down": 358684}
+{"t": 1798624374.641, "kind": "allowed", "method": "CONNECT", "host": "openrouter.ai", "port": 443, "address": "104.18.2.115", "reason": "declared", "sni": "openrouter.ai"}
+{"t": 1798624389.734, "kind": "closed", "host": "openrouter.ai", "port": 443, "bytes_up": 26853, "bytes_down": 125481}
+{"t": 1798624390.242, "kind": "allowed", "method": "CONNECT", "host": "openrouter.ai", "port": 443, "address": "104.18.2.115", "reason": "declared", "sni": "openrouter.ai"}
+{"t": 1798624404.582, "kind": "closed", "host": "openrouter.ai", "port": 443, "bytes_up": 27391, "bytes_down": 58378}
+{"t": 1798624404.599, "kind": "allowed", "method": "CONNECT", "host": "openrouter.ai", "port": 443, "address": "104.18.2.115", "reason": "declared", "sni": "openrouter.ai"}
+{"t": 1798624433.306, "kind": "closed", "host": "openrouter.ai", "port": 443, "bytes_up": 28383, "bytes_down": 94473}
+{"t": 1798624433.324, "kind": "allowed", "method": "CONNECT", "host": "openrouter.ai", "port": 443, "address": "104.18.3.115", "reason": "declared", "sni": "openrouter.ai"}
+{"t": 1798624448.706, "kind": "closed", "host": "openrouter.ai", "port": 443, "bytes_up": 29819, "bytes_down": 65096}
+{"t": 1798624448.721, "kind": "allowed", "method": "CONNECT", "host": "openrouter.ai", "port": 443, "address": "104.18.3.115", "reason": "declared", "sni": "openrouter.ai"}
+{"t": 1798624464.123, "kind": "closed", "host": "openrouter.ai", "port": 443, "bytes_up": 30914, "bytes_down": 53294}
+{"t": 1798624464.149, "kind": "allowed", "method": "CONNECT", "host": "openrouter.ai", "port": 443, "address": "104.18.2.115", "reason": "declared", "sni": "openrouter.ai"}
+{"t": 1798624488.127, "kind": "closed", "host": "openrouter.ai", "port": 443, "bytes_up": 31903, "bytes_down": 212801}
+{"t": 1798624488.138, "kind": "allowed", "method": "CONNECT", "host": "openrouter.ai", "port": 443, "address": "104.18.2.115", "reason": "declared", "sni": "openrouter.ai"}
+{"t": 1798624520.989, "kind": "closed", "host": "openrouter.ai", "port": 443, "bytes_up": 33834, "bytes_down": 230982}
+{"t": 1798624520.997, "kind": "allowed", "method": "CONNECT", "host": "openrouter.ai", "port": 443, "address": "104.18.2.115", "reason": "declared", "sni": "openrouter.ai"}
+{"t": 1798624545.013, "kind": "closed", "host": "openrouter.ai", "port": 443, "bytes_up": 36734, "bytes_down": 82315}
+{"t": 1798624545.969, "kind": "allowed", "method": "CONNECT", "host": "openrouter.ai", "port": 443, "address": "104.18.3.115", "reason": "declared", "sni": "openrouter.ai"}
+{"t": 1798624561.677, "kind": "closed", "host": "openrouter.ai", "port": 443, "bytes_up": 37969, "bytes_down": 33114}
+{"t": 1798624562.56, "kind": "allowed", "method": "CONNECT", "host": "openrouter.ai", "port": 443, "address": "104.18.3.115", "reason": "declared", "sni": "openrouter.ai"}
+{"t": 1798624615.424, "kind": "closed", "host": "openrouter.ai", "port": 443, "bytes_up": 38488, "bytes_down": 219526}
+{"t": 1798624615.679, "kind": "allowed", "method": "CONNECT", "host": "openrouter.ai", "port": 443, "address": "104.18.2.115", "reason": "declared", "sni": "openrouter.ai"}
+{"t": 1798624679.052, "kind": "closed", "host": "openrouter.ai", "port": 443, "bytes_up": 38830, "bytes_down": 63680}
+{"t": 1798624679.311, "kind": "allowed", "method": "CONNECT", "host": "openrouter.ai", "port": 443, "address": "104.18.3.115", "reason": "declared", "sni": "openrouter.ai"}
+{"t": 1798624717.112, "kind": "closed", "host": "openrouter.ai", "port": 443, "bytes_up": 39173, "bytes_down": 118254}
+{"t": 1798624717.389, "kind": "allowed", "method": "CONNECT", "host": "openrouter.ai", "port": 443, "address": "104.18.2.115", "reason": "declared", "sni": "openrouter.ai"}
+{"t": 1798624737.61, "kind": "closed", "host": "openrouter.ai", "port": 443, "bytes_up": 39511, "bytes_down": 283438}
+{"t": 1798624737.621, "kind": "allowed", "method": "CONNECT", "host": "openrouter.ai", "port": 443, "address": "104.18.3.115", "reason": "declared", "sni": "openrouter.ai"}
+{"t": 1798624741.69, "kind": "closed", "host": "openrouter.ai", "port": 443, "bytes_up": 39799, "bytes_down": 24217}
+{"t": 1798624741.705, "kind": "allowed", "method": "CONNECT", "host": "openrouter.ai", "port": 443, "address": "104.18.3.115", "reason": "declared", "sni": "openrouter.ai"}
+{"t": 1798624745.978, "kind": "closed", "host": "openrouter.ai", "port": 443, "bytes_up": 40087, "bytes_down": 30327}
+{"t": 1798624746.292, "kind": "allowed", "method": "CONNECT", "host": "openrouter.ai", "port": 443, "address": "104.18.3.115", "reason": "declared", "sni": "openrouter.ai"}
+{"t": 1798624749.105, "kind": "closed", "host": "openrouter.ai", "port": 443, "bytes_up": 40426, "bytes_down": 22736}
+{"t": 1798624749.619, "kind": "allowed", "method": "CONNECT", "host": "openrouter.ai", "port": 443, "address": "104.18.3.115", "reason": "declared", "sni": "openrouter.ai"}
+{"t": 1798624752.737, "kind": "closed", "host": "openrouter.ai", "port": 443, "bytes_up": 40793, "bytes_down": 38580}
+{"t": 1798624752.745, "kind": "allowed", "method": "CONNECT", "host": "openrouter.ai", "port": 443, "address": "104.18.3.115", "reason": "declared", "sni": "openrouter.ai"}
+{"t": 1798624758.171, "kind": "closed", "host": "openrouter.ai", "port": 443, "bytes_up": 41081, "bytes_down": 68783}
+{"t": 1798624758.483, "kind": "allowed", "method": "CONNECT", "host": "openrouter.ai", "port": 443, "address": "104.18.3.115", "reason": "declared", "sni": "openrouter.ai"}
+{"t": 1798624776.163, "kind": "closed", "host": "openrouter.ai", "port": 443, "bytes_up": 41475, "bytes_down": 210783}
+{"t": 1798624776.425, "kind": "allowed", "method": "CONNECT", "host": "openrouter.ai", "port": 443, "address": "104.18.3.115", "reason": "declared", "sni": "openrouter.ai"}
+{"t": 1798624780.383, "kind": "closed", "host": "openrouter.ai", "port": 443, "bytes_up": 41869, "bytes_down": 45848}
+{"t": 1798624780.841, "kind": "allowed", "method": "CONNECT", "host": "openrouter.ai", "port": 443, "address": "104.18.2.115", "reason": "declared", "sni": "openrouter.ai"}
+{"t": 1798624793.49, "kind": "closed", "host": "openrouter.ai", "port": 443, "bytes_up": 42299, "bytes_down": 110142}
+{"t": 1798624793.828, "kind": "allowed", "method": "CONNECT", "host": "openrouter.ai", "port": 443, "address": "104.18.3.115", "reason": "declared", "sni": "openrouter.ai"}
+{"t": 1798624799.134, "kind": "closed", "host": "openrouter.ai", "port": 443, "bytes_up": 42646, "bytes_down": 55718}
+{"t": 1798624799.434, "kind": "allowed", "method": "CONNECT", "host": "openrouter.ai", "port": 443, "address": "104.18.3.115", "reason": "declared", "sni": "openrouter.ai"}
+{"t": 1798624802.953, "kind": "closed", "host": "openrouter.ai", "port": 443, "bytes_up": 42999, "bytes_down": 37918}
+{"t": 1798624803.239, "kind": "allowed", "method": "CONNECT", "host": "openrouter.ai", "port": 443, "address": "104.18.3.115", "reason": "declared", "sni": "openrouter.ai"}
+{"t": 1798624808.971, "kind": "closed", "host": "openrouter.ai", "port": 443, "bytes_up": 43352, "bytes_down": 22609}
+{"t": 1798624809.246, "kind": "allowed", "method": "CONNECT", "host": "openrouter.ai", "port": 443, "address": "104.18.3.115", "reason": "declared", "sni": "openrouter.ai"}
+{"t": 1798624814.208, "kind": "closed", "host": "openrouter.ai", "port": 443, "bytes_up": 43690, "bytes_down": 42585}
+{"t": 1798624814.508, "kind": "allowed", "method": "CONNECT", "host": "openrouter.ai", "port": 443, "address": "104.18.3.115", "reason": "declared", "sni": "openrouter.ai"}
+{"t": 1798624818.462, "kind": "closed", "host": "openrouter.ai", "port": 443, "bytes_up": 44084, "bytes_down": 25256}
+{"t": 1798624818.712, "kind": "allowed", "method": "CONNECT", "host": "openrouter.ai", "port": 443, "address": "104.18.2.115", "reason": "declared", "sni": "openrouter.ai"}
+{"t": 1798624826.436, "kind": "closed", "host": "openrouter.ai", "port": 443, "bytes_up": 44536, "bytes_down": 80938}
+{"t": 1798624826.705, "kind": "allowed", "method": "CONNECT", "host": "openrouter.ai", "port": 443, "address": "104.18.2.115", "reason": "declared", "sni": "openrouter.ai"}
+{"t": 1798624832.538, "kind": "closed", "host": "openrouter.ai", "port": 443, "bytes_up": 44887, "bytes_down": 54086}
+{"t": 1798624832.831, "kind": "allowed", "method": "CONNECT", "host": "openrouter.ai", "port": 443, "address": "104.18.3.115", "reason": "declared", "sni": "openrouter.ai"}
+{"t": 1798624858.196, "kind": "closed", "host": "openrouter.ai", "port": 443, "bytes_up": 45281, "bytes_down": 222180}
+{"t": 1798624858.211, "kind": "allowed", "method": "CONNECT", "host": "openrouter.ai", "port": 443, "address": "104.18.3.115", "reason": "declared", "sni": "openrouter.ai"}
+{"t": 1798624875.128, "kind": "closed", "host": "openrouter.ai", "port": 443, "bytes_up": 45569, "bytes_down": 80847}
+{"t": 1798624876.585, "kind": "allowed", "method": "CONNECT", "host": "openrouter.ai", "port": 443, "address": "104.18.3.115", "reason": "declared", "sni": "openrouter.ai"}
+{"t": 1798624896.473, "kind": "closed", "host": "openrouter.ai", "port": 443, "bytes_up": 47417, "bytes_down": 244626}
+{"t": 1798624896.773, "kind": "allowed", "method": "CONNECT", "host": "openrouter.ai", "port": 443, "address": "104.18.3.115", "reason": "declared", "sni": "openrouter.ai"}
+{"t": 1798624908.954, "kind": "closed", "host": "openrouter.ai", "port": 443, "bytes_up": 47755, "bytes_down": 116257}
+{"t": 1798624909.225, "kind": "allowed", "method": "CONNECT", "host": "openrouter.ai", "port": 443, "address": "104.18.2.115", "reason": "declared", "sni": "openrouter.ai"}
+{"t": 1798624929.293, "kind": "closed", "host": "openrouter.ai", "port": 443, "bytes_up": 48150, "bytes_down": 184890}
+{"t": 1798624929.553, "kind": "allowed", "method": "CONNECT", "host": "openrouter.ai", "port": 443, "address": "104.18.3.115", "reason": "declared", "sni": "openrouter.ai"}
+{"t": 1798624965.878, "kind": "closed", "host": "openrouter.ai", "port": 443, "bytes_up": 48661, "bytes_down": 322960}
+{"t": 1798624967.496, "kind": "allowed", "method": "CONNECT", "host": "openrouter.ai", "port": 443, "address": "104.18.2.115", "reason": "declared", "sni": "openrouter.ai"}
+{"t": 1798625194.156, "kind": "closed", "host": "openrouter.ai", "port": 443, "bytes_up": 10958, "bytes_down": 2003859}
+{"t": 1798625194.167, "kind": "allowed", "method": "CONNECT", "host": "openrouter.ai", "port": 443, "address": "104.18.2.115", "reason": "declared", "sni": "openrouter.ai"}
+{"t": 1798625202.241, "kind": "closed", "host": "openrouter.ai", "port": 443, "bytes_up": 50713, "bytes_down": 40240}
+{"t": 1798625202.257, "kind": "allowed", "method": "CONNECT", "host": "openrouter.ai", "port": 443, "address": "104.18.2.115", "reason": "declared", "sni": "openrouter.ai"}
+{"t": 1798625228.243, "kind": "closed", "host": "openrouter.ai", "port": 443, "bytes_up": 51575, "bytes_down": 94858}
+{"t": 1798625228.534, "kind": "allowed", "method": "CONNECT", "host": "openrouter.ai", "port": 443, "address": "104.18.3.115", "reason": "declared", "sni": "openrouter.ai"}
+{"t": 1798625243.283, "kind": "closed", "host": "openrouter.ai", "port": 443, "bytes_up": 53256, "bytes_down": 73121}
+{"t": 1798625243.547, "kind": "allowed", "method": "CONNECT", "host": "openrouter.ai", "port": 443, "address": "104.18.3.115", "reason": "declared", "sni": "openrouter.ai"}
+{"t": 1798625296.248, "kind": "closed", "host": "openrouter.ai", "port": 443, "bytes_up": 54661, "bytes_down": 343085}
+{"t": 1798625296.927, "kind": "allowed", "method": "CONNECT", "host": "openrouter.ai", "port": 443, "address": "104.18.3.115", "reason": "declared", "sni": "openrouter.ai"}
+{"t": 1798625321.25, "kind": "closed", "host": "openrouter.ai", "port": 443, "bytes_up": 10958, "bytes_down": 121694}

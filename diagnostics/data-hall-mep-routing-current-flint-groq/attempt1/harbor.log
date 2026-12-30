@@ -1,0 +1,26 @@
+  1/1 Mean: 0.000 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 0:17:55 0:00:00
+adhoc • plebench-serve • openai/gpt-oss-120b:free
+┏━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━┓
+┃ Trials ┃ Exceptions ┃  Mean ┃
+┡━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━━┩
+│      1 │          0 │ 0.000 │
+└────────┴────────────┴───────┘
+
+┏━━━━━━━━┳━━━━━━━┓
+┃ Reward ┃ Count ┃
+┡━━━━━━━━╇━━━━━━━┩
+│ 0.0    │     1 │
+└────────┴───────┘
+
+Job Info
+Total runtime: 17m 55s
+Results written to 
+/home/kartiksingh912235/ple-google/runs/data-hall-mep-routing-current-flint-groq/attempt
+1/jobs/dev/result.json
+Inspect results by running `harbor view 
+/home/kartiksingh912235/ple-google/runs/data-hall-mep-routing-current-flint-groq/attempt
+1/jobs`
+Share results by running `harbor upload 
+/home/kartiksingh912235/ple-google/runs/data-hall-mep-routing-current-flint-groq/attempt
+1/jobs/dev`
+

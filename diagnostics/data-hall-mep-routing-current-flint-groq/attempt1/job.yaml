@@ -1,0 +1,25 @@
+job_name: dev
+jobs_dir: /home/kartiksingh912235/ple-google/runs/data-hall-mep-routing-current-flint-groq/attempt1/jobs
+n_concurrent_trials: 1
+environment:
+  import_path: kit.harbor_docker:KitDockerEnvironment
+  extra_docker_compose:
+  - /home/kartiksingh912235/ple-google/runs/data-hall-mep-routing-current-flint-groq/attempt1/task-limits.yaml
+agents:
+- import_path: kit.harbor_agent:ServeAgent
+  model_name: openai-compatible/openai/gpt-oss-120b:free
+  kwargs:
+    harness: ple-engineering-harness
+    image: plebench-serve:7c1593686934636e
+    serve: node /opt/harness/src/serve.mjs
+    allow:
+    - openrouter.ai:443
+    - api.groq.com:443
+    exceptions: []
+    run: 076fc1071ed7
+    deliverables:
+      data-hall-mep-routing:
+      - /app/files/dc_model__hall_seed000_d000__mep_routing/output/solution.py
+    env_file: /home/kartiksingh912235/.cache/plebench/.kit/private_env/23452-7ef1bfa5d802/serve.env
+tasks:
+- path: /home/kartiksingh912235/ple-google/runs/data-hall-mep-routing-current-flint-groq/tasks/data-hall-mep-routing

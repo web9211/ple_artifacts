@@ -1,0 +1,58 @@
+{
+    "schema_version": 1,
+    "task": {
+        "name": "data-hall-mep-routing",
+        "type": "local",
+        "digest": "sha256:4d68939aff0d864824672371de098eedd35a7b1e9d4773e1ec42ce886975ee67",
+        "path": "/home/kartiksingh912235/ple-google/runs/data-hall-mep-routing-current-flint-groq/tasks/data-hall-mep-routing"
+    },
+    "install_only": false,
+    "timeout_multiplier": 1.0,
+    "agent": {
+        "import_path": "kit.harbor_agent:ServeAgent",
+        "model_name": "openai-compatible/openai/gpt-oss-120b:free",
+        "skills": [],
+        "resume_trajectory": false,
+        "extra_allowed_hosts": [],
+        "kwargs": {
+            "harness": "ple-engineering-harness",
+            "image": "plebench-serve:7c1593686934636e",
+            "serve": "node /opt/harness/src/serve.mjs",
+            "allow": [
+                "openrouter.ai:443",
+                "api.groq.com:443"
+            ],
+            "exceptions": [],
+            "run": "076fc1071ed7",
+            "deliverables": {
+                "data-hall-mep-routing": [
+                    "/app/files/dc_model__hall_seed000_d000__mep_routing/output/solution.py"
+                ]
+            },
+            "env_file": "/home/kartiksingh912235/.cache/plebench/.kit/private_env/23452-7ef1bfa5d802/serve.env"
+        },
+        "mcp_servers": []
+    },
+    "skills": [],
+    "environment": {
+        "import_path": "kit.harbor_docker:KitDockerEnvironment",
+        "force_build": false,
+        "delete": true,
+        "cpu_enforcement_policy": "auto",
+        "memory_enforcement_policy": "auto",
+        "extra_docker_compose": [
+            "/home/kartiksingh912235/ple-google/runs/data-hall-mep-routing-current-flint-groq/attempt1/task-limits.yaml"
+        ],
+        "kwargs": {},
+        "extra_allowed_hosts": []
+    },
+    "extra_docker_compose": [
+        {
+            "path": "/home/kartiksingh912235/ple-google/runs/data-hall-mep-routing-current-flint-groq/attempt1/task-limits.yaml",
+            "digest": "sha256:7a94388563e0358e3e52451da26151aaacf4108550725d55eb8a1be98f92a259"
+        }
+    ],
+    "verifier": {
+        "disable": false
+    }
+}

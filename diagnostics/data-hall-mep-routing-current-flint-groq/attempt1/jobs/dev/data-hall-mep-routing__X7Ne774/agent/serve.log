@@ -1,0 +1,46 @@
+(node:1) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+{"ts":"2026-12-30T09:51:33.712Z","level":"info","message":"PLE WebSocket server listening","port":8765,"provider_chain":["openrouter","groq"],"official_mode":false}
+{"ts":"2026-12-30T09:51:36.509Z","level":"info","message":"In-memory workspace baseline created","file_count":8}
+{"ts":"2026-12-30T09:51:38.213Z","level":"info","message":"Workspace discovery completed","file_count":8,"parsed_count":7,"discovery_bytes_read":1405113,"skipped_by_file_limit":0,"skipped_by_byte_limit":0,"skipped_by_file_size":0,"revision_candidates":0,"parse_warnings":0}
+{"ts":"2026-12-30T09:51:47.449Z","level":"warn","message":"Groq vision HTTP 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m8ehb6jxewkrzzz28qnyk8qe` service tier `on_demand` on input tokens per minute (ITPM): Limit 7000, Used 6984, Requested 6317. Please try again in 54.008571428s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n","batch_number":2,"error_type":"Error"}
+{"ts":"2026-12-30T09:52:54.626Z","level":"info","message":"Task plan processed","approved":0,"rejected":2}
+{"ts":"2026-12-30T09:53:24.578Z","level":"info","message":"Task plan processed","approved":0,"rejected":2}
+{"ts":"2026-12-30T09:53:53.304Z","level":"info","message":"Task plan processed","approved":0,"rejected":2}
+{"ts":"2026-12-30T09:54:08.703Z","level":"info","message":"Task plan processed","approved":0,"rejected":2}
+{"ts":"2026-12-30T09:54:24.121Z","level":"info","message":"Task plan processed","approved":0,"rejected":2}
+{"ts":"2026-12-30T09:54:48.124Z","level":"info","message":"Task plan processed","approved":0,"rejected":2}
+{"ts":"2026-12-30T09:55:20.985Z","level":"info","message":"Task plan processed","approved":2,"rejected":0}
+{"ts":"2026-12-30T09:55:45.956Z","level":"warn","message":"Agent tool call failed","tool":"exec","error_type":"Error"}
+{"ts":"2026-12-30T09:55:45.957Z","level":"warn","message":"Agent tool call failed","tool":"exec","error_type":"Error"}
+{"ts":"2026-12-30T09:56:02.548Z","level":"warn","message":"Agent tool call failed","tool":"exec","error_type":"Error"}
+{"ts":"2026-12-30T09:56:55.666Z","level":"warn","message":"Agent tool call failed","tool":"exec","error_type":"Error"}
+{"ts":"2026-12-30T09:57:59.296Z","level":"warn","message":"Agent tool call failed","tool":"exec","error_type":"Error"}
+{"ts":"2026-12-30T09:58:37.378Z","level":"warn","message":"Agent tool call failed","tool":"exec","error_type":"Error"}
+{"ts":"2026-12-30T09:58:57.608Z","level":"warn","message":"Agent tool call failed","tool":"exec","error_type":"Error"}
+{"ts":"2026-12-30T09:59:01.686Z","level":"warn","message":"Agent tool call failed","tool":"exec","error_type":"Error"}
+{"ts":"2026-12-30T09:59:06.277Z","level":"warn","message":"Agent tool call failed","tool":"exec","error_type":"Error"}
+{"ts":"2026-12-30T09:59:09.609Z","level":"warn","message":"Agent tool call failed","tool":"read_file","error_type":"Error"}
+{"ts":"2026-12-30T09:59:12.734Z","level":"warn","message":"Agent tool call failed","tool":"exec","error_type":"Error"}
+{"ts":"2026-12-30T09:59:18.471Z","level":"warn","message":"Agent tool call failed","tool":"exec","error_type":"Error"}
+{"ts":"2026-12-30T09:59:36.409Z","level":"warn","message":"Agent tool call failed","tool":"exec","error_type":"Error"}
+{"ts":"2026-12-30T09:59:40.825Z","level":"warn","message":"Agent tool call failed","tool":"exec","error_type":"Error"}
+{"ts":"2026-12-30T09:59:53.817Z","level":"warn","message":"Agent tool call failed","tool":"exec","error_type":"Error"}
+{"ts":"2026-12-30T09:59:59.415Z","level":"warn","message":"Agent tool call failed","tool":"exec","error_type":"Error"}
+{"ts":"2026-12-30T10:00:03.227Z","level":"warn","message":"Agent tool call failed","tool":"exec","error_type":"Error"}
+{"ts":"2026-12-30T10:00:09.224Z","level":"warn","message":"Agent tool call failed","tool":"exec","error_type":"Error"}
+{"ts":"2026-12-30T10:00:14.495Z","level":"warn","message":"Agent tool call failed","tool":"exec","error_type":"Error"}
+{"ts":"2026-12-30T10:00:18.699Z","level":"warn","message":"Agent tool call failed","tool":"exec","error_type":"Error"}
+{"ts":"2026-12-30T10:00:26.693Z","level":"warn","message":"Agent tool call failed","tool":"exec","error_type":"Error"}
+{"ts":"2026-12-30T10:00:32.820Z","level":"warn","message":"Agent tool call failed","tool":"exec","error_type":"Error"}
+{"ts":"2026-12-30T10:00:58.193Z","level":"warn","message":"Agent tool call failed","tool":"exec","error_type":"Error"}
+{"ts":"2026-12-30T10:01:15.388Z","level":"warn","message":"Agent tool call failed","tool":"exec","error_type":"Error"}
+{"ts":"2026-12-30T10:01:36.757Z","level":"warn","message":"Agent tool call failed","tool":"exec","error_type":"Error"}
+{"ts":"2026-12-30T10:01:49.213Z","level":"warn","message":"Agent tool call failed","tool":"exec","error_type":"Error"}
+{"ts":"2026-12-30T10:02:09.537Z","level":"warn","message":"Agent tool call failed","tool":"exec","error_type":"Error"}
+{"ts":"2026-12-30T10:02:46.178Z","level":"warn","message":"Agent tool call failed","tool":"exec","error_type":"Error"}
+{"ts":"2026-12-30T10:06:42.237Z","level":"warn","message":"Agent tool call failed","tool":"exec","error_type":"Error"}
+{"ts":"2026-12-30T10:07:08.511Z","level":"warn","message":"Agent tool call failed","tool":"exec","error_type":"Error"}
+{"ts":"2026-12-30T10:07:23.534Z","level":"warn","message":"Agent tool call failed","tool":"exec","error_type":"Error"}
+{"ts":"2026-12-30T10:08:16.493Z","level":"warn","message":"Agent tool call failed","tool":"exec","error_type":"Error"}
+{"ts":"2026-12-30T10:08:42.971Z","level":"info","message":"Five-pass exit gate completed","verified":false,"hard_clear":false,"review_status":"FAIL","issue_count":1}

@@ -1,0 +1,27 @@
+{
+  "format": 1,
+  "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+  "created": "2026-12-30T10:09:29Z",
+  "harness": {
+    "name": "ple-engineering-harness",
+    "model_api": "openai-compatible/openai/gpt-oss-120b:free",
+    "tree": null,
+    "files": null,
+    "commit": null,
+    "dirty": false
+  },
+  "tasks": {
+    "data-hall-mep-routing": {
+      "run": "data-hall-mep-routing-current-flint-groq",
+      "trial": "data-hall-mep-routing__X7Ne774",
+      "ended": "ok",
+      "reward": 0.0,
+      "tree": null,
+      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+      "files": {},
+      "final_message": "5d2118fcb5050523c6948f0b9a73d22cb469c893",
+      "deleted": [],
+      "skipped": []
+    }
+  }
+}
