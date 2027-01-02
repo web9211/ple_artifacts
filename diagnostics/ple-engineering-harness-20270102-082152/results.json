@@ -1,0 +1,32 @@
+{
+  "submission": "ple-engineering-harness",
+  "model": "openai-compatible/openai/gpt-oss-120b",
+  "score": 0.0,
+  "complete": false,
+  "unmeasured": [
+    "wind-diaphragm-shear"
+  ],
+  "judge_model": "openai/gpt-oss-120b",
+  "date": "2027-01-02T08:24:33Z",
+  "submission_dir": "/home/rishu921135/ple-engineering-harness",
+  "model_base_url": null,
+  "no_export": false,
+  "tasks_repo": "google/physical-engineerings-last-exam",
+  "tasks_revision": "a10b6d1b56534e2b029615b9df903e13d0a20ad7",
+  "tasks": [
+    {
+      "id": "wind-diaphragm-shear",
+      "score": 0.0,
+      "reward": null,
+      "measured": false,
+      "status": "evaluator: RuntimeError",
+      "kind": "evaluator",
+      "seconds": null,
+      "trial": "attempt1/jobs/dev/wind-diaphragm-shear__kLT6t2L",
+      "tokens": null,
+      "graded_by": "",
+      "artifact": "",
+      "claimed": null
+    }
+  ]
+}

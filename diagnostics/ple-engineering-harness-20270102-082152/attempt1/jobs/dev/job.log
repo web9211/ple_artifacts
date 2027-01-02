@@ -1,0 +1,165 @@
+Building Docker image harbor-prebuilt:harbor-docker-egress-control-sidecar--b67f71411fe7d8f5 from /home/rishu921135/.local/share/uv/tools/harbor/lib/python3.12/site-packages/harbor/environments/docker/harbor-docker-egress-control-sidecar using /home/rishu921135/.local/share/uv/tools/harbor/lib/python3.12/site-packages/harbor/environments/docker/harbor-docker-egress-control-sidecar/Dockerfile at 2027-01-02 08:21:55.463048+00:00
+Skipping image OS validation for hb__6b6a273421ab23ee3ef976a515e20959: docker inspect returned 1
+Trial wind-diaphragm-shear__kLT6t2L failed: Docker compose command failed for environment wind-diaphragm-shear. Command: docker compose --project-name wind-diaphragm-shear__klt6t2l__env --project-directory /home/rishu921135/ple/runs/ple-engineering-harness-20270102-082152/tasks/wind-diaphragm-shear/environment -f /tmp/tmpijiajgm0/wind-diaphragm-shear__kLT6t2L__env-docker-compose-resources.json -f /home/rishu921135/.local/share/uv/tools/harbor/lib/python3.12/site-packages/harbor/environments/docker/docker-compose-build.yaml -f /home/rishu921135/ple/runs/ple-engineering-harness-20270102-082152/attempt1/task-limits.yaml -f /tmp/tmp7ox0rt9x/docker-compose-environment.json -f /tmp/tmp3043pd9g/docker-compose-mounts.json -f /home/rishu921135/.local/share/uv/tools/harbor/lib/python3.12/site-packages/harbor/environments/docker/docker-compose-egress-control.yaml -f /home/rishu921135/ple/kit/compose/docker-compose-egress-gost.yaml -f /tmp/tmpv0ybexxb/docker-compose-egress-control-services.json up --detach --wait. Return code: 1. Stdout:  Image wind-diaphragm-shear__klt6t2l__env-main Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 760B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 707B done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/python:3.12-slim
+#3 DONE 0.1s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 2B done
+#4 DONE 0.0s
+
+#5 [1/7] FROM docker.io/library/python:3.12-slim@sha256:df5f432ededef71dda688441d1e57f631b2427541ac6cce5cf65da41745d3f76
+#5 resolve docker.io/library/python:3.12-slim@sha256:df5f432ededef71dda688441d1e57f631b2427541ac6cce5cf65da41745d3f76 0.0s done
+#5 DONE 0.0s
+
+#6 [internal] load build context
+#6 transferring context: 6.90kB done
+#6 DONE 0.0s
+
+#7 [2/7] RUN apt-get update     && apt-get install -y --no-install-recommends ca-certificates coreutils file jq poppler-utils unzip zip libgomp1     && rm -rf /var/lib/apt/lists/*
+#7 CACHED
+
+#8 [5/7] COPY filesystem/ /filesystem/
+#8 CACHED
+
+#9 [6/7] RUN ln -s /filesystem /workspace
+#9 CACHED
+
+#10 [4/7] RUN python -m pip install --no-cache-dir --only-binary=:all: -r /tmp/corrino-requirements.txt     && python -m pip check
+#10 CACHED
+
+#11 [3/7] COPY requirements.txt /tmp/corrino-requirements.txt
+#11 CACHED
+
+#12 [7/7] WORKDIR /filesystem
+#12 CACHED
+
+#13 exporting to image
+#13 exporting layers done
+#13 exporting manifest sha256:b1917e21cd0220833e785eb4184c7202d777caf9c31744e754ab2952535d0c5e done
+#13 exporting config sha256:1d878e316b456fc0ea127e5b0c6afcbcd3ad6a1377b5f5acbeaf092e1a3d7720 done
+#13 exporting attestation manifest sha256:d2e446e69ea193dca8e91e70cdcdb8c6f7d7bc1b9942706c9c1db8a9b8113e4b 0.0s done
+#13 exporting manifest list sha256:c19e9272267fea5557c4edd9d128d8c467dd6470aa644dc1e4f5121597db355f
+#13 exporting manifest list sha256:c19e9272267fea5557c4edd9d128d8c467dd6470aa644dc1e4f5121597db355f 0.0s done
+#13 naming to docker.io/library/wind-diaphragm-shear__klt6t2l__env-main:latest done
+#13 unpacking to docker.io/library/wind-diaphragm-shear__klt6t2l__env-main:latest done
+#13 DONE 0.1s
+
+#14 resolving provenance for metadata file
+#14 DONE 0.0s
+ Image wind-diaphragm-shear__klt6t2l__env-main Built 
+ Network wind-diaphragm-shear__klt6t2l__env_default Creating 
+ Network wind-diaphragm-shear__klt6t2l__env_default Created 
+ Container wind-diaphragm-shear__klt6t2l__env-harbor-docker-egress-control-sidecar-1 Creating 
+ Container wind-diaphragm-shear__klt6t2l__env-harbor-docker-egress-control-sidecar-1 Created 
+ Container wind-diaphragm-shear__klt6t2l__env-main-1 Creating 
+ Container wind-diaphragm-shear__klt6t2l__env-main-1 Error response from daemon: range of CPUs is from 0.01 to 2.00, as there are only 2 CPUs available 
+Error response from daemon: range of CPUs is from 0.01 to 2.00, as there are only 2 CPUs available
+. Stderr: None. 
+Collecting main service artifacts
+Failed to download artifact '/filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/submission.zip' from service 'main' (best-effort)
+Traceback (most recent call last):
+  File "/home/rishu921135/.local/share/uv/tools/harbor/lib/python3.12/site-packages/harbor/trial/trial.py", line 351, in run
+    await self._prepare()
+  File "/home/rishu921135/.local/share/uv/tools/harbor/lib/python3.12/site-packages/harbor/trial/trial.py", line 385, in _prepare
+    await self._setup_agent_environment()
+  File "/home/rishu921135/.local/share/uv/tools/harbor/lib/python3.12/site-packages/harbor/trial/trial.py", line 1148, in _setup_agent_environment
+    await self._start_agent_environment()
+  File "/home/rishu921135/.local/share/uv/tools/harbor/lib/python3.12/site-packages/harbor/trial/trial.py", line 1154, in _start_agent_environment
+    await asyncio.wait_for(
+  File "/usr/lib/python3.12/asyncio/tasks.py", line 520, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "/home/rishu921135/.local/share/uv/tools/harbor/lib/python3.12/site-packages/harbor/environments/docker/docker.py", line 908, in start
+    await self._run_docker_compose_command(["up", "--detach", "--wait"])
+  File "/home/rishu921135/.local/share/uv/tools/harbor/lib/python3.12/site-packages/harbor/environments/docker/docker.py", line 656, in _run_docker_compose_command
+    raise RuntimeError(
+RuntimeError: Docker compose command failed for environment wind-diaphragm-shear. Command: docker compose --project-name wind-diaphragm-shear__klt6t2l__env --project-directory /home/rishu921135/ple/runs/ple-engineering-harness-20270102-082152/tasks/wind-diaphragm-shear/environment -f /tmp/tmpijiajgm0/wind-diaphragm-shear__kLT6t2L__env-docker-compose-resources.json -f /home/rishu921135/.local/share/uv/tools/harbor/lib/python3.12/site-packages/harbor/environments/docker/docker-compose-build.yaml -f /home/rishu921135/ple/runs/ple-engineering-harness-20270102-082152/attempt1/task-limits.yaml -f /tmp/tmp7ox0rt9x/docker-compose-environment.json -f /tmp/tmp3043pd9g/docker-compose-mounts.json -f /home/rishu921135/.local/share/uv/tools/harbor/lib/python3.12/site-packages/harbor/environments/docker/docker-compose-egress-control.yaml -f /home/rishu921135/ple/kit/compose/docker-compose-egress-gost.yaml -f /tmp/tmpv0ybexxb/docker-compose-egress-control-services.json up --detach --wait. Return code: 1. Stdout:  Image wind-diaphragm-shear__klt6t2l__env-main Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 760B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 707B done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/python:3.12-slim
+#3 DONE 0.1s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 2B done
+#4 DONE 0.0s
+
+#5 [1/7] FROM docker.io/library/python:3.12-slim@sha256:df5f432ededef71dda688441d1e57f631b2427541ac6cce5cf65da41745d3f76
+#5 resolve docker.io/library/python:3.12-slim@sha256:df5f432ededef71dda688441d1e57f631b2427541ac6cce5cf65da41745d3f76 0.0s done
+#5 DONE 0.0s
+
+#6 [internal] load build context
+#6 transferring context: 6.90kB done
+#6 DONE 0.0s
+
+#7 [2/7] RUN apt-get update     && apt-get install -y --no-install-recommends ca-certificates coreutils file jq poppler-utils unzip zip libgomp1     && rm -rf /var/lib/apt/lists/*
+#7 CACHED
+
+#8 [5/7] COPY filesystem/ /filesystem/
+#8 CACHED
+
+#9 [6/7] RUN ln -s /filesystem /workspace
+#9 CACHED
+
+#10 [4/7] RUN python -m pip install --no-cache-dir --only-binary=:all: -r /tmp/corrino-requirements.txt     && python -m pip check
+#10 CACHED
+
+#11 [3/7] COPY requirements.txt /tmp/corrino-requirements.txt
+#11 CACHED
+
+#12 [7/7] WORKDIR /filesystem
+#12 CACHED
+
+#13 exporting to image
+#13 exporting layers done
+#13 exporting manifest sha256:b1917e21cd0220833e785eb4184c7202d777caf9c31744e754ab2952535d0c5e done
+#13 exporting config sha256:1d878e316b456fc0ea127e5b0c6afcbcd3ad6a1377b5f5acbeaf092e1a3d7720 done
+#13 exporting attestation manifest sha256:d2e446e69ea193dca8e91e70cdcdb8c6f7d7bc1b9942706c9c1db8a9b8113e4b 0.0s done
+#13 exporting manifest list sha256:c19e9272267fea5557c4edd9d128d8c467dd6470aa644dc1e4f5121597db355f
+#13 exporting manifest list sha256:c19e9272267fea5557c4edd9d128d8c467dd6470aa644dc1e4f5121597db355f 0.0s done
+#13 naming to docker.io/library/wind-diaphragm-shear__klt6t2l__env-main:latest done
+#13 unpacking to docker.io/library/wind-diaphragm-shear__klt6t2l__env-main:latest done
+#13 DONE 0.1s
+
+#14 resolving provenance for metadata file
+#14 DONE 0.0s
+ Image wind-diaphragm-shear__klt6t2l__env-main Built 
+ Network wind-diaphragm-shear__klt6t2l__env_default Creating 
+ Network wind-diaphragm-shear__klt6t2l__env_default Created 
+ Container wind-diaphragm-shear__klt6t2l__env-harbor-docker-egress-control-sidecar-1 Creating 
+ Container wind-diaphragm-shear__klt6t2l__env-harbor-docker-egress-control-sidecar-1 Created 
+ Container wind-diaphragm-shear__klt6t2l__env-main-1 Creating 
+ Container wind-diaphragm-shear__klt6t2l__env-main-1 Error response from daemon: range of CPUs is from 0.01 to 2.00, as there are only 2 CPUs available 
+Error response from daemon: range of CPUs is from 0.01 to 2.00, as there are only 2 CPUs available
+. Stderr: None. 
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/rishu921135/.local/share/uv/tools/harbor/lib/python3.12/site-packages/harbor/trial/artifact_handler.py", line 330, in _download_artifact
+    await source_env.service_download_file(
+  File "/home/rishu921135/.local/share/uv/tools/harbor/lib/python3.12/site-packages/harbor/environments/docker/docker.py", line 1052, in service_download_file
+    await self.download_file(source_path, target_path)
+  File "/home/rishu921135/.local/share/uv/tools/harbor/lib/python3.12/site-packages/harbor/environments/docker/docker.py", line 1037, in download_file
+    await self._platform.download_file(source_path, target_path)
+  File "/home/rishu921135/.local/share/uv/tools/harbor/lib/python3.12/site-packages/harbor/environments/docker/docker_unix.py", line 185, in download_file
+    await self._env._run_docker_compose_command(
+  File "/home/rishu921135/.local/share/uv/tools/harbor/lib/python3.12/site-packages/harbor/environments/docker/docker.py", line 656, in _run_docker_compose_command
+    raise RuntimeError(
+RuntimeError: Docker compose command failed for environment wind-diaphragm-shear. Command: docker compose --project-name wind-diaphragm-shear__klt6t2l__env --project-directory /home/rishu921135/ple/runs/ple-engineering-harness-20270102-082152/tasks/wind-diaphragm-shear/environment -f /tmp/tmpijiajgm0/wind-diaphragm-shear__kLT6t2L__env-docker-compose-resources.json -f /home/rishu921135/.local/share/uv/tools/harbor/lib/python3.12/site-packages/harbor/environments/docker/docker-compose-build.yaml -f /home/rishu921135/ple/runs/ple-engineering-harness-20270102-082152/attempt1/task-limits.yaml -f /tmp/tmp7ox0rt9x/docker-compose-environment.json -f /tmp/tmp3043pd9g/docker-compose-mounts.json -f /home/rishu921135/.local/share/uv/tools/harbor/lib/python3.12/site-packages/harbor/environments/docker/docker-compose-egress-control.yaml -f /home/rishu921135/ple/kit/compose/docker-compose-egress-gost.yaml -f /tmp/tmpv0ybexxb/docker-compose-egress-control-services.json cp main:/filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/submission.zip /home/rishu921135/ple/runs/ple-engineering-harness-20270102-082152/attempt1/jobs/dev/wind-diaphragm-shear__kLT6t2L/artifacts/filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/submission.zip. Return code: 1. Stdout: no container found for service "main"
+. Stderr: None. 
+Not retrying trial because the maximum number of retries has been reached

@@ -1,0 +1,29 @@
+Tip: There are many benchmarks available in Harbor's registry.
+Run `harbor datasets list` to see all available datasets.
+
+  1/1 Mean: 0.000 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 0:02:21 0:00:00
+adhoc • plebench-serve • openai/gpt-oss-120b
+┏━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━┓
+┃ Trials ┃ Exceptions ┃  Mean ┃
+┡━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━━┩
+│      0 │          1 │ 0.000 │
+└────────┴────────────┴───────┘
+
+┏━━━━━━━━━━━━━━┳━━━━━━━┓
+┃ Exception    ┃ Count ┃
+┡━━━━━━━━━━━━━━╇━━━━━━━┩
+│ RuntimeError │     1 │
+└──────────────┴───────┘
+
+Job Info
+Total runtime: 2m 21s
+Results written to 
+/home/rishu921135/ple/runs/ple-engineering-harness-20270102-082152/attempt1/jo
+bs/dev/result.json
+Inspect results by running `harbor view 
+/home/rishu921135/ple/runs/ple-engineering-harness-20270102-082152/attempt1/jo
+bs`
+Share results by running `harbor upload 
+/home/rishu921135/ple/runs/ple-engineering-harness-20270102-082152/attempt1/jo
+bs/dev`
+

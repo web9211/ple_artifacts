@@ -1,0 +1,34 @@
+{
+    "task": {
+        "path": "/home/rishu921135/ple/runs/ple-engineering-harness-20270102-082152/tasks/wind-diaphragm-shear"
+    },
+    "trial_name": "wind-diaphragm-shear__kLT6t2L",
+    "trials_dir": "/home/rishu921135/ple/runs/ple-engineering-harness-20270102-082152/attempt1/jobs/dev",
+    "agent": {
+        "import_path": "kit.harbor_agent:ServeAgent",
+        "model_name": "openai-compatible/openai/gpt-oss-120b",
+        "kwargs": {
+            "harness": "ple-engineering-harness",
+            "image": "plebench-serve:2b3ec6783aed72bf",
+            "serve": "node /opt/harness/src/serve.mjs",
+            "allow": [
+                "api.groq.com:443"
+            ],
+            "exceptions": [],
+            "run": "c932ecb43a34",
+            "deliverables": {
+                "wind-diaphragm-shear": [
+                    "/filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/submission.zip"
+                ]
+            },
+            "env_file": "/home/rishu921135/.cache/plebench/.kit/private_env/2062-954692feb3d8/serve.env"
+        }
+    },
+    "environment": {
+        "import_path": "kit.harbor_docker:KitDockerEnvironment",
+        "extra_docker_compose": [
+            "/home/rishu921135/ple/runs/ple-engineering-harness-20270102-082152/attempt1/task-limits.yaml"
+        ]
+    },
+    "job_id": "15af186f-9501-45c9-b378-10dbf7122231"
+}
