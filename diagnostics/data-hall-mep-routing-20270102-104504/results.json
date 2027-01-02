@@ -1,0 +1,34 @@
+{
+  "submission": "ple-engineering-harness",
+  "model": "openai-compatible/openai/gpt-oss-120b",
+  "score": 0.0,
+  "complete": true,
+  "unmeasured": [],
+  "judge_model": "openai/gpt-oss-120b",
+  "date": "2027-01-02T10:47:28Z",
+  "submission_dir": "/home/rishu921135/ple-engineering-harness",
+  "model_base_url": null,
+  "no_export": false,
+  "tasks_repo": "google/physical-engineerings-last-exam",
+  "tasks_revision": "a10b6d1b56534e2b029615b9df903e13d0a20ad7",
+  "tasks": [
+    {
+      "id": "data-hall-mep-routing",
+      "score": 0.0,
+      "reward": 0.0,
+      "measured": true,
+      "status": "ok",
+      "kind": "ok",
+      "seconds": 90,
+      "trial": "attempt1/jobs/dev/data-hall-mep-routing__eZXUE6S",
+      "tokens": {
+        "input": 47340,
+        "cache": 40192,
+        "output": 5187
+      },
+      "graded_by": "",
+      "artifact": "",
+      "claimed": null
+    }
+  ]
+}
