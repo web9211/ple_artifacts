@@ -1,0 +1,24 @@
+job_name: dev
+jobs_dir: /home/rishu921135/ple/runs/ple-engineering-harness-20270102-100821/attempt1/jobs
+n_concurrent_trials: 1
+environment:
+  import_path: kit.harbor_docker:KitDockerEnvironment
+  extra_docker_compose:
+  - /home/rishu921135/ple/runs/ple-engineering-harness-20270102-100821/attempt1/task-limits.yaml
+agents:
+- import_path: kit.harbor_agent:ServeAgent
+  model_name: openai-compatible/openai/gpt-oss-120b
+  kwargs:
+    harness: ple-engineering-harness
+    image: plebench-serve:2b3ec6783aed72bf
+    serve: node /opt/harness/src/serve.mjs
+    allow:
+    - api.groq.com:443
+    exceptions: []
+    run: 689c1d689bbb
+    deliverables:
+      data-hall-mep-routing:
+      - /app/files/dc_model__hall_seed000_d000__mep_routing/output/solution.py
+    env_file: /home/rishu921135/.cache/plebench/.kit/private_env/9266-8f9574610422/serve.env
+tasks:
+- path: /home/rishu921135/ple/runs/ple-engineering-harness-20270102-100821/tasks/data-hall-mep-routing
